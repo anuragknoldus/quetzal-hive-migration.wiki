@@ -11,15 +11,15 @@
 	source .bashrc
 * Navigate to hive/conf and create hive-site.xml file
 
-`<configuration>
-<property>
-<name>hive.metastore.schema.verification</name>
-<value>false</value>
-</property>
-<property>
-<name>hive.metastore.warehouse.dir</name>
-<value>file:///tmp</value><description></description></property><property><name>fs.default.name</name><value>file:///tmp</value></property>
-</configuration>`
+> `<configuration>
+> <property>
+> <name>hive.metastore.schema.verification</name>
+> <value>false</value>
+> </property>
+> <property>
+> <name>hive.metastore.warehouse.dir</name>
+> <value>file:///tmp</value><description></description></property><property><name>fs.default.name</name><value>file:///tmp</value></property>
+> </configuration>`
 
 * Create a copy for **hive-env.sh.template** as **hive-env.sh** and update the path for Hadoop in _HADOOP_HOME_ and _HIVE_CONF_DIR_.
 * By default, Hive uses Derby database. Initialize Derby database.
