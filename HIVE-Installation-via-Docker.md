@@ -8,6 +8,7 @@ For installing HIVE via Docker you need to install Docker first.
 > $ sudo apt-get update
 * Make sure you are about to install from the Docker repo instead of the default Ubuntu 16.04 repo:
 > $ apt-cache policy docker-ce
+
 Notice that docker-ce is not installed, but the candidate for installation is from the Docker repository for Ubuntu 16.04. The docker-ce version number might be different.
 * Finally, install Docker:
 > $ sudo apt-get install -y docker-ce
@@ -28,9 +29,9 @@ The output should be similar to the following, showing that the service is activ
 * You need a Dockerfile to install Hive via Docker. You can get the Dockerfile in the [project](https://github.com/anuragknoldus/quetzal-hive-migration/tree/develop/docker).
 * Keep Dockerfile in a folder and open terminal in that folder.
 * To create a container run the following command:- 
-> sudo docker build -t test-hive-docker .
+> $ sudo docker build -t hive-docker .
 * Let's run a container using the latest image of Ubuntu.
-> sudo docker run -it test-hive-docker
+> $ sudo docker run -it hive-docker
 
 Your command prompt should change to reflect the fact that you're now working inside the container and should take this form:-
 
