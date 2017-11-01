@@ -7,9 +7,9 @@
 > tar -xzvf hadoop.tar.gz
 > tar -xzvf hive.tar.gz
 * Edit the ".bashrc" file to add path as HADOOP_HOME and HIVE_HOME.
-	gedit .bashrc
+> gedit .bashrc
 * Run below command to make the changes work in same terminal.
-	source .bashrc
+> source .bashrc
 * Navigate to hive/conf and create hive-site.xml file
 
 `<configuration>
