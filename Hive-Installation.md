@@ -1,8 +1,9 @@
+### Steps to Install HIVE
 * Download and Rename Hadoop using the following command:-
 > wget http://redrockdigimark.com/apachemirror/hadoop/common/hadoop-2.8.2/hadoop-2.8.2.tar.gz -O hadoop.tar.gz
 * Download and Rename Hive from using the following command :- 
 > wget http://redrockdigimark.com/apachemirror/hive/hive-2.3.0/apache-hive-2.3.0-bin.tar.gz -O hive.tar.gz
-* To install Hadoop and Hive extract the tar file using the command -
+* To extract the tar file for Hadoop and Hive use the command below -
 > tar -xzvf hadoop.tar.gz
 > tar -xzvf hive.tar.gz
 * Edit the ".bashrc" file to add path as HADOOP_HOME and HIVE_HOME.
