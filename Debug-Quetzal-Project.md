@@ -1,12 +1,12 @@
 ### Steps to Debug Quetzal Project
 
 * First clone the Quetzal project from [here](https://git.cm-elsevier.com/elssie/poc-elssie-knowledge-management).
-* Open Project and go to Run/Debug Configurations **Run** -> **Edit Configurations** -> **+**(Add New Configuration[Alt + Insert]) -> **Remote**.
+* Open Project in Intellij IDEA and go to Run/Debug Configurations **Run** -> **Edit Configurations** -> **+**(Add New Configuration[Alt + Insert]) -> **Remote**.
 * Now, write the Name for your remote configuration and from Configuration tab write port as **7777** and then, click Ok.
 * Create a /data/tmp folder onto your machine at the root level and Put the test.nt (or *.nt file) into the /data folder (You can find .nt file on [Confluence Page](https://confluence.elsevier.com/display/ELSSIE/Running+SPARQL+Queries+on+Quetzal))
 * Export DATAFILE and FILETYPE in **dockerEnvt.sh** script under **docker** package. 
 
-> `export DATAFILE=<path_to_ntFile>`
+> `export DATAFILE=<path_to_nt_file>`
 
 > `export FILETYPE=nt`
 
