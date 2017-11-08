@@ -1,4 +1,4 @@
-For installing HIVE via Docker you need to install Docker first.
+For installing HIVE via Docker you need to install Docker first. You can find Docker official documentation [here](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#set-up-the-repository).
 ### Steps to Install Docker
 * First, add the GPG key for the official Docker repository to the system:
 > $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
