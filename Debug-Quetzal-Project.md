@@ -14,4 +14,4 @@
 
 > `JAVA_OPTS="$_JAVA_OPTIONS -Dfile.encoding=UTF-8 -Xdebug -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=7777"`
 
-* Add checkpoints and Run script **dockerLess-runLoadPostgres.sh** under postgresql package to start debugging through remote configuration.
+* Add checkpoints and Run script **dockerLess-runLoadPostgres.sh** under postgresql package to start debugging through remote configuration for Data Ingestion.
